@@ -1,0 +1,10 @@
+# Social links shown at the bottom of the about page and in the footer.
+# Fill in / uncomment what you use; delete the rest.
+email: gfava.phd@gmail.com
+scholar_userid: # your Google Scholar ID (the string after user= in your profile URL)
+orcid_id: # e.g. 0000-0002-XXXX-XXXX
+arxiv_userid: fava_g_1 # check your arXiv author page for the exact ID
+github_username: # your GitHub username
+# linkedin_username:
+# x_username:
+rss_icon: true
