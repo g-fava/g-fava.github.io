@@ -2,18 +2,21 @@
 layout: page
 permalink: /talks/
 title: talks
-description: A selection of talks, seminars, and outreach lectures.
+description: Seminars, invited and contributed talks.
 nav: true
 nav_order: 2
 ---
 
-#### Invited talks & seminars
+#### Seminars & talks
 
-- **Boundary and bulk perturbations in vectorial active matter** — Center for Soft Condensed Matter Physics, Soochow University, Suzhou (2025)
-- **Decentralized learning in active matter** — University of Calabria, Rende (2026)
+- **Presentation seminar** — Soochow University, Suzhou (May 2025)
+- **Invited seminar** — [SIFS Young Seminars](https://www.fisicastatistica.org/young-seminars-sifs) (April 2025)
+- **Contributed talk** — [IV Conference of the Italian Society of Statistical Physics](https://www.fisicastatistica.unipr.it/conf/PARMA2024/welcome.php), Parma (June 2024)
+- **Contributed talk** — [DPG Spring Meeting](https://berlin24.dpg-tagungen.de/), Berlin (March 2024)
+- **Contributed talk** — [Frontiers in Non-equilibrium Physics](https://www2.yukawa.kyoto-u.ac.jp/~noneq-active-matter2023/index.php), YITP Kyoto (August 2023)
+- **Seminar** — [MPI-DS, Department of Living Matter Physics](https://www.ds.mpg.de/lmp), Göttingen (May 2023)
+- **Contributed talk** — [APS March Meeting](https://march.aps.org/), Las Vegas (March 2023)
 
 #### Outreach
 
-- Physics lessons on Brownian and active Brownian motion for liceo scientifico students — Associazione Culturale Scholè, Calabria (2026)
-
-<!-- Add more entries here: title — venue, city (year) -->
+- Physics lessons for high-school students (Brownian and active Brownian motion) — Associazione Culturale Scholè, Calabria
