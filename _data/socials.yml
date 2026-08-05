@@ -1,10 +1,9 @@
-# Social links shown at the bottom of the about page and in the footer.
-# Fill in / uncomment what you use; delete the rest.
+# Social links (keys must match the jekyll-socials plugin exactly)
 email: gfava.phd@gmail.com
-scholar_userid: # your Google Scholar ID (the string after user= in your profile URL)
-orcid_id: # e.g. 0000-0002-XXXX-XXXX
-arxiv_userid: fava_g_1 # check your arXiv author page for the exact ID
-github_username: # your GitHub username
-# linkedin_username:
-# x_username:
+arxiv_id: fava_g_1
 rss_icon: true
+# Uncomment and fill these when you have the IDs — with real values only,
+# never leave a key empty:
+# scholar_userid: XXXXXXXXXXXX
+# orcid_id: 0000-000X-XXXX-XXXX
+# github_username: g-fava
