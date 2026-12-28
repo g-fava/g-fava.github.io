@@ -3,6 +3,7 @@ layout: page
 permalink: /other/
 title: other
 nav: true
+published: false # hidden for now: delete this line to bring the page back
 nav_order: 3
 ---
 

@@ -22,6 +22,7 @@ html[data-theme="dark"] {
   font-family: inherit;
   font-size: 0.9rem;
   line-height: 1.45;
+  text-align: center;
 }
 
 .profile .more-info p {
