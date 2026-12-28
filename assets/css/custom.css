@@ -1,0 +1,35 @@
+:root {
+  --global-theme-color: #2f5d8a;
+  --global-hover-color: #2f5d8a;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #8fb8de;
+  --global-hover-color: #8fb8de;
+}
+
+/* Homepage photo */
+@media (min-width: 576px) {
+  .profile {
+    max-width: 220px;
+  }
+
+  .profile.float-left {
+    margin-right: 2rem;
+    margin-bottom: 4rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .profile.float-left {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 1rem;
+  }
+
+  .profile img {
+    display: block;
+    width: 180px;
+    margin: 0 auto;
+  }
+}
