@@ -2,7 +2,6 @@
 # Every other section is a list of "- bullet: ..." lines (Markdown is allowed).
 cv:
   name: Giuseppe Fava
-  label: Postdoctoral Researcher in Theoretical Physics
   email: gfava.phd@gmail.com
 
   sections:
@@ -31,7 +30,7 @@ cv:
         date: 2023-11
         highlights:
           - June–November 2023
-          - "Supervisor: Dr. Benoît Mahault"
+          - "Supervisor: Prof. Benoît Mahault"
 
       - institution: University of Florence
         location: Florence, Italy
