@@ -8,15 +8,38 @@ html[data-theme="dark"] {
   --global-hover-color: #8fb8de;
 }
 
-/* Homepage photo */
+/* Homepage photo, with affiliation and contacts below it */
+.post article {
+  display: flow-root;
+}
+
+.profile img.rounded-circle {
+  border-radius: 50%;
+}
+
+.profile .more-info {
+  margin-top: 1.25rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.profile .more-info p {
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
 @media (min-width: 576px) {
-  .profile {
-    max-width: 220px;
+  .profile.float-left {
+    float: left;
+    width: 220px;
+    margin-right: 2.5rem;
+    margin-bottom: 1rem;
   }
 
-  .profile.float-left {
-    margin-right: 2rem;
-    margin-bottom: 4rem;
+  /* keep the text in its own column beside the photo */
+  .profile + .clearfix {
+    display: flow-root;
   }
 }
 
@@ -25,6 +48,7 @@ html[data-theme="dark"] {
     width: 100%;
     margin-right: 0;
     margin-bottom: 1rem;
+    text-align: center;
   }
 
   .profile img {
