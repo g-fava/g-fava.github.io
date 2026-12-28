@@ -1,9 +1,8 @@
 # Social links (keys must match the jekyll-socials plugin exactly)
 email: gfava.phd@gmail.com
-arxiv_id: fava_g_1
 rss_icon: true
 # Uncomment and fill these when you have the IDs — with real values only,
 # never leave a key empty:
-# scholar_userid: XXXXXXXXXXXX
+scholar_userid: 36_9RJ0AAAAJ
 # orcid_id: 0000-000X-XXXX-XXXX
 # github_username: g-fava

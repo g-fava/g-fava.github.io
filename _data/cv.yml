@@ -1,106 +1,96 @@
+# Sections named Experience and Education use the fields shown below.
+# Every other section is a list of "- bullet: ..." lines (Markdown is allowed).
 cv:
   name: Giuseppe Fava
   label: Postdoctoral Researcher in Theoretical Physics
   email: gfava.phd@gmail.com
-  location: Paris, France / Suzhou, China
-  image: ""
-  summary: >
-    Theoretical and computational physicist working on non-equilibrium statistical
-    mechanics and active matter — flocking, confinement effects, and decentralized
-    learning in many-body systems.
 
   sections:
-    Current position:
+    Experience:
       - company: Soochow University & LPTMC, Sorbonne Université
         position: Postdoctoral Researcher
-        location: Suzhou, China & Paris, France
+        location: Suzhou & Paris
         start_date: 2025-05
         end_date: 2028-04
-        summary: "Supervisors: Prof. Xiaqing Shi & Alexandre Solon"
+        summary: "Supervisors: Prof. Xiaqing Shi and Alexandre Solon"
 
     Education:
       - institution: University of Insubria
         location: Como, Italy
-        url: https://www.uninsubria.eu/
-        area: Physics — active matter, flocking, confinement effects
-        studyType: PhD
+        area: Active matter, flocking, confinement effects
+        studyType: PhD in Physics
         start_date: 2021-11
         end_date: 2025-02
-        summary: "Supervisor: Prof. Francesco Ginelli"
+        highlights:
+          - "Thesis: [Boundary and bulk perturbations in vectorial active matter](https://arxiv.org/abs/2609.28593)"
+          - "Supervisor: Prof. Francesco Ginelli"
 
-      - institution: Max Planck Institute for Dynamics and Self-Organization (LMP department)
+      - institution: Max Planck Institute for Dynamics and Self-Organization, Department of Living Matter Physics
         location: Göttingen, Germany
-        url: https://www.ds.mpg.de/lmp
-        area: Physics
         studyType: Visiting PhD student
-        start_date: 2023-06
-        end_date: 2023-11
-        summary: "Host: Dr. Benoît Mahault"
+        date: 2023-11
+        highlights:
+          - June–November 2023
+          - "Supervisor: Dr. Benoît Mahault"
 
       - institution: University of Florence
         location: Florence, Italy
-        area: Physics
-        studyType: MSc
+        studyType: Master degree in Physics
         start_date: 2018-12
         end_date: 2021-09
-        score: "110/110 cum laude"
-        summary: "Thesis: The Casimir effect in flocking active matter systems (supervisor: Prof. Francesco Ginelli)"
+        highlights:
+          - 110/110 cum laude
+          - "Thesis: The Casimir effect in flocking active matter systems"
+          - "Supervisor: Prof. Francesco Ginelli"
 
       - institution: University of Florence
         location: Florence, Italy
-        area: Physics
-        studyType: BSc
+        studyType: Bachelor degree in Physics
         start_date: 2015-09
         end_date: 2018-12
-        score: "110/110 cum laude"
+        highlights:
+          - 110/110 cum laude
 
-    Invited & contributed talks:
-      - title: Presentation seminar, Soochow University
-        date: 2025-05-21
-      - title: SIFS Young Seminars (invited)
-        date: 2025-04-10
-      - title: IV Conference of the Italian Society of Statistical Physics, Parma (contributed talk)
-        date: 2024-06-24
-      - title: DPG Spring Meeting, Berlin (contributed talk)
-        date: 2024-03-21
-      - title: Frontiers in Non-equilibrium Physics, YITP Kyoto (contributed talk)
-        date: 2023-08
-      - title: MPI-DS, Department of Living Matter Physics, Göttingen (seminar)
-        date: 2023-05-02
-      - title: APS March Meeting, Las Vegas (contributed talk)
-        date: 2023-03-09
+    Seminars & talks:
+      - bullet: "**Sep 2026** — Contributed talk, [Nonlinear Dynamics and Emergence Across Scales: Active, Chaotic, and Complex Systems](https://www.we-heraeus-stiftung.de/veranstaltungen/nonlinear-dynamics-and-emergence-across-scales-active-chaotic-and-complex-systems/main/), Roscoff"
+      - bullet: "**Mar 2026** — Contributed talk, [Active & Intelligent Living Matter Conference II](https://www.doostmohammadilab.com/erice2026), Erice"
+      - bullet: "**May 2025** — Presentation seminar, Soochow University, Suzhou"
+      - bullet: "**Apr 2025** — Invited seminar, [SIFS Young Seminars](https://www.fisicastatistica.org/young-seminars-sifs)"
+      - bullet: "**Jun 2024** — Contributed talk, [IV Conference of the Italian Society of Statistical Physics](https://www.fisicastatistica.unipr.it/conf/PARMA2024/welcome.php), Parma"
+      - bullet: "**Mar 2024** — Contributed talk, [DPG Meeting 2024](https://berlin24.dpg-tagungen.de/), Berlin"
+      - bullet: "**Aug 2023** — Contributed talk, [Frontiers in Non-equilibrium Physics](https://www2.yukawa.kyoto-u.ac.jp/~noneq-active-matter2023/index.php), YITP, Kyoto"
+      - bullet: "**May 2023** — Seminar, [MPI-DS, Department of Living Matter Physics](https://www.ds.mpg.de/lmp), Göttingen"
+      - bullet: "**Mar 2023** — Contributed talk, [APS March Meeting](https://march.aps.org/), Las Vegas"
 
-    Selected conferences, schools & workshops:
-      - title: Journées de Physique Statistique, Paris (flash talk)
-        date: 2026-01
-      - title: Nonequilibrium Systems Under Control, Lorentz Center, Leiden (poster)
-        date: 2025-09
-      - title: From Flocking Birds to Migrating Cells, STATPHYS29 satellite, Leiden (poster)
-        date: 2025-07
-      - title: Interdisciplinary Challenges in the Physics of Complexity and Life, EMBL Heidelberg (poster)
-        date: 2025-06
-      - title: Future Directions in Non-equilibrium Statistical Physics, KITS/IOP/CECAM, Beijing
-        date: 2025-05
-      - title: Active Matter — Interfaces and Boundaries, CECAM/CSRC, Beijing
-        date: 2024-04
-      - title: STATPHYS28, Tokyo
-        date: 2023-08
-      - title: Active Matter at Surfaces and in Complex Environments, MPI-PKS Dresden (poster)
-        date: 2023-06
-      - title: Active Matter and Complex Media, Cargèse (poster)
-        date: 2022-09
-      - title: Fluctuation-induced Forces, WE-Heraeus Foundation (poster, online)
-        date: 2022-02
+    Conferences, schools & workshops:
+      - bullet: "**Sep 2026** — [Nonlinear Dynamics and Emergence Across Scales: Active, Chaotic, and Complex Systems](https://www.we-heraeus-stiftung.de/veranstaltungen/nonlinear-dynamics-and-emergence-across-scales-active-chaotic-and-complex-systems/main/), Roscoff (talk)"
+      - bullet: "**Mar 2026** — [Active & Intelligent Living Matter Conference II](https://www.doostmohammadilab.com/erice2026), Erice (talk)"
+      - bullet: "**Jan 2026** — [Journées de Physique Statistique](https://jstat.phys.ens.fr/fr), Paris (flash talk)"
+      - bullet: "**Sep 2025** — [Nonequilibrium Systems Under Control](https://www.lorentzcenter.nl/nonequilibrium-systems-under-control.html), Lorentz Center, Leiden (poster)"
+      - bullet: "**Jul 2025** — From Flocking Birds to Migrating Cells, STATPHYS29 satellite, Leiden (poster)"
+      - bullet: "**Jun 2025** — [Interdisciplinary Challenges in the Physics of Complexity and Life](https://www.embl.org/about/info/course-and-conference-office/events/intcha25/), EMBL, Heidelberg (poster)"
+      - bullet: "**May 2025** — [Future Directions in Non-equilibrium Statistical Physics](https://2025-kits-fdnsp.casconf.cn/), KITS, IOP, CECAM, Beijing"
+      - bullet: "**Jun 2024** — [IV Conference of the Italian Society of Statistical Physics](https://www.fisicastatistica.unipr.it/conf/PARMA2024/welcome.php), SIFS, Parma (talk)"
+      - bullet: "**Apr 2024** — [Active Matter: Interfaces and Boundaries](https://www.csrc.ac.cn/en/event/workshop/2024-03-07/120.html), CECAM, Beijing"
+      - bullet: "**Mar 2024** — [DPG Meeting 2024](https://berlin24.dpg-tagungen.de/), Berlin (talk)"
+      - bullet: "**Aug–Sep 2023** — [SIFS School 2023](https://sifsschool2023.imtlucca.it/), Lucca"
+      - bullet: "**Aug 2023** — [STATPHYS28](https://statphys28.org/index.html), Tokyo"
+      - bullet: "**Jul–Aug 2023** — [Frontiers in Non-equilibrium Physics](https://www2.yukawa.kyoto-u.ac.jp/~noneq-active-matter2023/index.php), YITP, Kyoto (talk)"
+      - bullet: "**Jun 2023** — [Active Matter at Surfaces and in Complex Environments](https://www.pks.mpg.de/amsce23), MPI-PKS, Dresden (poster)"
+      - bullet: "**Mar 2023** — [APS March Meeting 2023](https://march.aps.org/), Las Vegas (talk)"
+      - bullet: "**Sep–Oct 2022** — [Active Matter and Complex Media](https://liphy.univ-grenoble-alpes.fr/en/cargese2022), Cargèse (poster)"
+      - bullet: "**Aug–Sep 2022** — [SIFS School 2022](https://sifsschool2022.imtlucca.it/), Lucca"
+      - bullet: "**Aug 2022** — [Active Matter: the Next 25 Years](https://www.lorentzcenter.nl/active-matter-the-next-25-years-2022.html), Lorentz Center, Leiden"
+      - bullet: "**Jul 2022** — [Coarsegrained2022](https://sites.google.com/view/coarsegrained2022/home), CNR, Rome (poster)"
+      - bullet: "**Jun 2022** — [II Conference of the Italian Society of Statistical Physics](https://www.fisicastatistica.unipr.it/conf/PARMA2022/welcome_E.php), SIFS, Parma (poster)"
+      - bullet: "**Jun 2022** — [Statistical Physics of Deep Learning](https://spdl.lakecomoschool.org/), Lake Como School, Como"
+      - bullet: "**Feb 2022** — [Fluctuation-induced Forces](https://www.we-heraeus-stiftung.de/veranstaltungen/seminare/2022/fluctuation-induced-forces/main/), WE-Heraeus Foundation, online (poster)"
 
-    Teaching & tutoring:
-      - title: Tutor for the "Active Matter" course (Prof. Ginelli), SIFS School, Lucca
-        date: 2023-09
-      - title: General tutor in Maths & Physics for students with learning disabilities and working students, University of Insubria
-        date: 2023
-      - title: Tutor, "Analytical Mechanics", University of Insubria
-        date: 2022–2023
-      - title: Tutor, "Statistics & Probability" and "General Physics II Laboratory", University of Insubria
-        date: 2022
+    Tutoring:
+      - bullet: "**2023** — Tutor for the Active Matter course (Prof. Ginelli), SIFS School 2023, Lucca"
+      - bullet: "**2023** — General tutor in Maths and Physics for students with learning disabilities and student-workers, University of Insubria"
+      - bullet: "**2022–2023** — Tutor for Analytical Mechanics, University of Insubria"
+      - bullet: "**2022** — Tutor for Statistics and Probability and General Physics II Laboratory, University of Insubria"
 
     Refereeing:
-      - title: "Referee for: Journal of Statistical Mechanics, Journal of Statistical Physics, Physica Scripta, New Journal of Physics"
+      - bullet: "[Physical Review E](https://journals.aps.org/pre/), [Journal of Statistical Mechanics](https://iopscience.iop.org/journal/1742-5468), [Journal of Statistical Physics](https://www.springer.com/journal/10955), [New Journal of Physics](https://iopscience.iop.org/journal/1367-2630)"
